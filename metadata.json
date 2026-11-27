@@ -1,0 +1,6 @@
+{
+  "name": "HanziBrücke — Deutsch · English · Mandarin",
+  "description": "Dreisprachiger Mandarin-Chinesisch-Trainer (Deutsch, Englisch, Chinesisch) mit echter Mandarin-Sprachausgabe, Pinyin, türkischer Aussprachehilfe, deutscher Lautschrift, Zahlen-Baukasten, Alltagssituationen und Tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
